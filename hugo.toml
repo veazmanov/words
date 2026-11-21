@@ -1,11 +1,30 @@
 baseURL = 'https://words.vjbe.net/'
 locale = 'en-gb'
 title = 'Words'
-theme = 'quire'
+theme = 'tufte-css'
 
 [params]
   author = 'Victor Elgersma-Azmanov'
   email = 'victor@vjbe.net'
+  description = 'Essays and notes by Victor Elgersma-Azmanov'
+  mainSections = ['posts']
+
+[params.tufte]
+  cookieDomain = 'vjbe.net'   # share the light/dark choice with the other vjbe.net sites
+
+[[menus.main]]
+  name = 'vjbe.net'
+  url = 'https://vjbe.net/'
+  weight = 1
+[[menus.main]]
+  name = 'RSS'
+  url = '/index.xml'
+  weight = 2
 
 [permalinks]
   posts = '/:year/:month/:day/:slug/'
+
+[markup.goldmark.parser.attribute]
+  block = true          # lets you write {.links} under a list
+[markup.highlight]
+  noClasses = false     # code in the text colour, no syntax colours
