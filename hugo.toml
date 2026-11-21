@@ -2,6 +2,7 @@ baseURL = 'https://words.vjbe.net/'
 locale = 'en-gb'
 title = 'Words'
 theme = 'tufte-css'
+disableKinds = ['rss']   # no feed
 
 [params]
   author = 'Victor Elgersma-Azmanov'
@@ -16,13 +17,9 @@ theme = 'tufte-css'
   name = 'vjbe.net'
   url = 'https://vjbe.net/'
   weight = 1
-[[menus.main]]
-  name = 'RSS'
-  url = '/index.xml'
-  weight = 2
 
 [permalinks]
-  posts = '/:year/:month/:day/:slug/'
+  posts = '/:slug/'   # slug is a short random ID, e.g. /z5xph/
 
 [markup.goldmark.parser.attribute]
   block = true          # lets you write {.links} under a list
