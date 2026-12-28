@@ -5,9 +5,9 @@ theme = 'tufte-css'
 disableKinds = ['rss']   # no feed
 
 [params]
-  author = 'Victor Elgersma-Azmanov'
+  author = 'Victor Azmanov'
   email = 'victor@vjbe.net'
-  description = 'Essays and notes by Victor Elgersma-Azmanov'
+  description = 'Essays and notes by Victor Azmanov'
   mainSections = ['posts']
 
 [params.tufte]
