@@ -21,6 +21,5 @@ build:
 |                            |                              |
 |----------------------------|------------------------------|
 | tfkls                      | <https://tfkls.dev>          |
-| Aspharon's radical website | <https://asph.me>            |
 | Koendev                    | <https://koendev.nl>         |
 | Mia's web corner           | <https://mianet.nl>          |
