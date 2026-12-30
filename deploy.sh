@@ -3,8 +3,8 @@
 set -euo pipefail
 
 # Folder name on the server and the live address. Change these once you pick a subdomain.
-REMOTE_DIR="words"
-URL="https://words.vjbe.net"
+REMOTE_DIR="blog"
+URL="https://blog.azmanov.net"
 
 # Always run from the site root, wherever the script is called from
 cd "$(dirname "$0")"

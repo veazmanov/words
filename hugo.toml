@@ -1,8 +1,7 @@
-baseURL = 'https://words.vjbe.net/'
+baseURL = 'https://blog.azmanov.net/'
 locale = 'en-gb'
-title = 'Words'
+title = "Victor Azmanov's Blog"
 theme = 'tufte-css'
-disableKinds = ['rss']   # no feed
 
 [params]
   author = 'Victor Azmanov'
@@ -11,12 +10,20 @@ disableKinds = ['rss']   # no feed
   mainSections = ['posts']
 
 [params.tufte]
-  cookieDomain = 'vjbe.net'   # share the light/dark choice with the other vjbe.net sites
+  cookieDomain = 'azmanov.net'   # share the light/dark choice with the other azmanov.net sites
 
 [[menus.main]]
-  name = 'vjbe.net'
-  url = 'https://vjbe.net/'
+  name = 'azmanov.net'
+  url = 'https://azmanov.net/'
   weight = 1
+[[menus.main]]
+  name = 'Blogroll'
+  url = '/blogroll/'
+  weight = 2
+[[menus.main]]
+  name = 'RSS'
+  url = '/index.xml'
+  weight = 3
 
 [permalinks]
   posts = '/:slug/'   # slug is a short random ID, e.g. /z5xph/
