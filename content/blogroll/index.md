@@ -13,3 +13,8 @@ build:
 | Eclecticpassions         | <https://eclecticpassions.net>         |
 | Shells and Pebbles       | <https://www.shellsandpebbles.com/>    |
 | Intellectual Mathematics | <https://intellectualmathematics.com/> |
+| tfkls                    | <https://tfkls.dev>                    |
+| EmmaCat                  | <https://emmacat.pages.gay/>           |
+| Aspharon's radical website | <https://asph.me>                      |
+| Koendev                  | <https://koendev.nl>                   |
+| Mia's web corner         | <https://mianet.nl>                    |
