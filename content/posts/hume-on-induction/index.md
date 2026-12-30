@@ -12,7 +12,7 @@ Much ink has been spilled on justifying induction. I am more interested in how H
 
 [Slides (PDF)](https://drive.vjbe.net/2026-09-19-hume-presentation-v1.pdf)
 
-{{< video src="https://samizdat.vjbe.net/2026-09-19-hume-talk-fixed.mp4" >}}
+{{< video src="https://video.vjbe.net/2026-09-19-hume-talk-fixed.mp4" >}}
 
 **Transcript**
 
