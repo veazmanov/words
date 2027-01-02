@@ -15,6 +15,7 @@ build:
 | Eclecticpassions         | <https://eclecticpassions.net>         |
 | Shells and Pebbles       | <https://www.shellsandpebbles.com/>    |
 | Intellectual Mathematics | <https://intellectualmathematics.com/> |
+| George Hotz              | <https://geohot.github.io/blog/>       |
 
 ## Personal sites I find cool
 
